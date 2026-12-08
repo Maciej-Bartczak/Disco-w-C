@@ -49,7 +49,14 @@ Projekt został przygotowany i zaprezentowany m.in. na **Nocy Politechniki Wroc�
 
 ---
 
+## Diagram przejść maszyny stanów (`stan_gry_t`)
+
+![Diagram przejść maszyny stanów – Disco w C](Dokumentacja/diagram_maszyny_stanow.png)
+
+---
+
 ## Dokumentacja (do druku / edycji w Word i Google Docs)
 
+- [Dokumentacja techniczna projektu (założenia, BOM, omówienie kodu)](Dokumentacja/Dokumentacja_projektu_Disco_w_C_275790.docx)
 - [Instrukcja obsługi i opis budowy (Noc PWr)](Dokumentacja/Instrukcja_obslugi_Disco_w_C_Noc_PWr.docx)
 - [Protokół szybkiej naprawy dla prowadzących](Dokumentacja/Protokol_szybkiej_naprawy_Disco_w_C_Noc_PWr.docx)

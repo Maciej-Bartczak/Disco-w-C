@@ -1335,7 +1335,7 @@ static void Gra_ObsluzStan(void)
                     if (trudnosc == TR_LATWY) {
                         Gra_DodajKrok();
                     } else {
-                        ++dl_sekw;
+                        if (dl_sekw < DL_MAX_SEKW) ++dl_sekw;
                         for (uint8_t i = 0; i < dl_sekw; ++i)
                             sekwencja[i] = rand() % LICZBA_LED;
                     }
