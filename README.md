@@ -55,8 +55,9 @@ Projekt został przygotowany i zaprezentowany m.in. na **Nocy Politechniki Wroc�
 
 ---
 
-## Dokumentacja (do druku / edycji w Word i Google Docs)
+## Dokumentacja (do druku / edycji w Word, PDF i Google Docs)
 
-- [Dokumentacja techniczna projektu (założenia, BOM, omówienie kodu)](Dokumentacja/Dokumentacja_projektu_Disco_w_C_275790.docx)
+- [Dokumentacja techniczna projektu – PDF (gotowa do oddania)](Dokumentacja/Dokumentacja_projektu_Disco_w_C_275790.pdf)
+- [Dokumentacja techniczna projektu – Word (.docx)](Dokumentacja/Dokumentacja_projektu_Disco_w_C_275790.docx)
 - [Instrukcja obsługi i opis budowy (Noc PWr)](Dokumentacja/Instrukcja_obslugi_Disco_w_C_Noc_PWr.docx)
 - [Protokół szybkiej naprawy dla prowadzących](Dokumentacja/Protokol_szybkiej_naprawy_Disco_w_C_Noc_PWr.docx)
